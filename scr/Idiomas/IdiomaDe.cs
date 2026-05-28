@@ -3,6 +3,9 @@ namespace Multinavigator.Idiomas
 {
     internal class IdiomaDe : IIdiomaStrings
     {
+        public string Incognito_HTML_Description     => "Geben Sie eine URL ein oder suchen Sie etwas in der Leiste oben.<br/>Ihre Aktivitäten werden nicht auf diesem Gerät gespeichert.";
+        public string Incognito_HTML_Header          => "Neuer Inkognito-Tab";
+        public string Incognito_HTML_Title           => "Inkognito";
         public string About_Github            => "Code auf GitHub ansehen";
         public string About_Github_button             => "⭐ Auf GitHub vormerken";
         public string Theme_ColorDarkWebContent      => "Webinhalt im Dunkelmodus";

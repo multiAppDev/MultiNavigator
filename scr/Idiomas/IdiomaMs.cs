@@ -3,6 +3,9 @@ namespace Multinavigator.Idiomas
 {
     internal class IdiomaMs : IIdiomaStrings
     {
+        public string Incognito_HTML_Description     => "Taip URL atau cari sesuatu dalam bar di atas.<br/>Aktiviti anda tidak akan disimpan pada peranti ini.";
+        public string Incognito_HTML_Header          => "Tab inkognito baharu";
+        public string Incognito_HTML_Title           => "Inkognito";
         public string About_Github            => "Lihat kod di GitHub";
         public string About_Github_button             => "⭐ Beri bintang di GitHub";
         public string Theme_ColorDarkWebContent      => "Kandungan web dalam mod gelap";

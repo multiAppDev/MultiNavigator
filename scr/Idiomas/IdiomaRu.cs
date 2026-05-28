@@ -3,6 +3,9 @@ namespace Multinavigator.Idiomas
 {
     internal class IdiomaRu : IIdiomaStrings
     {
+        public string Incognito_HTML_Description     => "Введите URL-адрес или введите запрос в строке выше.<br/>Ваши действия не будут сохранены на этом устройстве.";
+        public string Incognito_HTML_Header          => "Новая вкладка инкогнито";
+        public string Incognito_HTML_Title           => "Инкогнито";
         public string About_Github            => "Посмотреть код на GitHub";
         public string About_Github_button             => "⭐ Поставить звезду на GitHub";
         public string Theme_ColorDarkWebContent      => "Веб-контент в темном режиме";

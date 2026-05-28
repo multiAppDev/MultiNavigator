@@ -3,6 +3,9 @@ namespace Multinavigator.Idiomas
 {
     internal class IdiomaRo : IIdiomaStrings
     {
+        public string Incognito_HTML_Description     => "Introduceți o adresă URL sau căutați ceva în bara de mai sus.<br/>Activitatea dvs. nu va fi salvată pe acest dispozitiv.";
+        public string Incognito_HTML_Header          => "Filă nouă incognito";
+        public string Incognito_HTML_Title           => "Incognito";
         public string About_Github            => "Vezi codul pe GitHub";
         public string About_Github_button             => "⭐ Acordă o stea pe GitHub";
         public string Theme_ColorDarkWebContent      => "Conținut web în modul întunecat";

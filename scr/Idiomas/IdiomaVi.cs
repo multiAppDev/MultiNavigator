@@ -3,6 +3,9 @@ namespace Multinavigator.Idiomas
 {
     internal class IdiomaVi : IIdiomaStrings
     {
+        public string Incognito_HTML_Description     => "Nhập URL hoặc tìm kiếm thứ gì đó trong thanh bên trên.<br/>Hoạt động của bạn sẽ không được lưu trên thiết bị này.";
+        public string Incognito_HTML_Header          => "Tab ẩn danh mới";
+        public string Incognito_HTML_Title           => "Ẩn danh";
         public string About_Github            => "Xem mã trên GitHub";
         public string About_Github_button             => "⭐ Gắn sao trên GitHub";
         public string Theme_ColorDarkWebContent      => "Nội dung web ở chế độ tối";

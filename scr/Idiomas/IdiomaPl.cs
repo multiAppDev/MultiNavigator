@@ -3,6 +3,9 @@ namespace Multinavigator.Idiomas
 {
     internal class IdiomaPl : IIdiomaStrings
     {
+        public string Incognito_HTML_Description     => "Wpisz adres URL lub wyszukaj coś w pasku powyżej.<br/>Twoja aktywność nie zostanie zapisana na tym urządzeniu.";
+        public string Incognito_HTML_Header          => "Nowa karta incognito";
+        public string Incognito_HTML_Title           => "Incognito";
         public string About_Github            => "Zobacz kod na GitHub";
         public string About_Github_button             => "⭐ Dodaj gwiazdkę na GitHub";
         public string Theme_ColorDarkWebContent      => "Treść stron internetowych en trybie ciemnym";

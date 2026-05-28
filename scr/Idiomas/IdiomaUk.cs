@@ -3,6 +3,9 @@ namespace Multinavigator.Idiomas
 {
     internal class IdiomaUk : IIdiomaStrings
     {
+        public string Incognito_HTML_Description     => "Введіть URL-адресу або знайдіть щось у рядку вище.<br/>Ваша активność не буде збережена на цьому пристрої.";
+        public string Incognito_HTML_Header          => "Нова вкладка інкогніто";
+        public string Incognito_HTML_Title           => "Інкогніто";
         public string About_Github            => "Переглянути код на GitHub";
         public string About_Github_button             => "⭐ Поставити зірку на GitHub";
         public string Theme_ColorDarkWebContent      => "Веб-контент у темному режимі";

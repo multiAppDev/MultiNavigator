@@ -3,6 +3,9 @@ namespace Multinavigator.Idiomas
 {
     internal class IdiomaHi : IIdiomaStrings
     {
+        public string Incognito_HTML_Description     => "ऊपर दी गई पट्टी में URL टाइप करें या कुछ खोजें।<br/>आपकी गतिविधि इस डिवाइस पर सेव नहीं की जाएगी।";
+        public string Incognito_HTML_Header          => "नई गुप्त टैब";
+        public string Incognito_HTML_Title           => "गुप्त";
         public string About_Github            => "GitHub पर कोड देखें";
         public string About_Github_button             => "⭐ GitHub पर स्टार दें";
         public string Theme_ColorDarkWebContent      => "डार्क मोड में वेब सामग्री";

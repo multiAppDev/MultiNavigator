@@ -3,6 +3,9 @@ namespace Multinavigator.Idiomas
 {
     internal class IdiomaUr : IIdiomaStrings
     {
+        public string Incognito_HTML_Description     => "اوپر دی گئی پٹی میں URL ٹائپ کریں یا کچھ تلاش کریں۔<br/>آپ کی سرگرمی اس ڈیوائس پر محفوظ نہیں کی جائے گی۔";
+        public string Incognito_HTML_Header          => "نیا خفیہ ٹیب";
+        public string Incognito_HTML_Title           => "خفیہ";
         public string About_Github            => "GitHub پر کوڈ دیکھیں";
         public string About_Github_button             => "⭐ GitHub پر ستارہ دیں";
         public string Theme_ColorDarkWebContent      => "ڈارک موڈ میں ویب مواد";

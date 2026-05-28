@@ -3,6 +3,9 @@ namespace Multinavigator.Idiomas
 {
     internal class IdiomaKo : IIdiomaStrings
     {
+        public string Incognito_HTML_Description     => "위의 바에 URL을 입력하거나 검색하세요.<br/>이 기기에는 활동 내역이 저장되지 않습니다.";
+        public string Incognito_HTML_Header          => "새 시크릿 탭";
+        public string Incognito_HTML_Title           => "시크릿 모드";
         public string About_Github            => "GitHub에서 코드 보기";
         public string About_Github_button             => "⭐ GitHub에서 별표 주기";
         public string Theme_ColorDarkWebContent      => "다크 모드의 웹 콘텐츠";

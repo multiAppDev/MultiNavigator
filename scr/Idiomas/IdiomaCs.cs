@@ -3,6 +3,9 @@ namespace Multinavigator.Idiomas
 {
     internal class IdiomaCs : IIdiomaStrings
     {
+        public string Incognito_HTML_Description     => "Zadejte adresu URL nebo něco vyhledejte v horním řádku.<br/>Vaše aktivita nebude v tomto zařízení uložena.";
+        public string Incognito_HTML_Header          => "Nová anonymní karta";
+        public string Incognito_HTML_Title           => "Anonymní";
         public string About_Github            => "Zobrazit kód na GitHubu";
         public string About_Github_button             => "⭐ Ohodnoťte na GitHubu";
         public string Theme_ColorDarkWebContent      => "Webový obsah v tmavém režimu";

@@ -3,6 +3,9 @@ namespace Multinavigator.Idiomas
 {
     internal class IdiomaJa : IIdiomaStrings
     {
+        public string Incognito_HTML_Description     => "上のバーにURLを入力するか、何かを検索してください。<br/>このデバイスにアクティビティは保存されません。";
+        public string Incognito_HTML_Header          => "新しいシークレット タブ";
+        public string Incognito_HTML_Title           => "シークレット";
         public string About_Github            => "GitHubでコードを表示";
         public string About_Github_button             => "⭐ GitHubでスターをつける";
         public string Theme_ColorDarkWebContent      => "ダークモードのウェブコンテンツ";

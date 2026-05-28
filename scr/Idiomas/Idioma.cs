@@ -330,6 +330,9 @@ namespace Multinavigator.Idiomas
         string Notas_MsgDelete { get; }
         string Notas_MsgConfirm { get; }
         // THEMEEDITOR
+        string Incognito_HTML_Description { get; }
+        string Incognito_HTML_Header { get; }
+        string Incognito_HTML_Title { get; }
         string Theme_ColorDarkWebContent { get; }
         string Theme_WindowTitle { get; }
         string Theme_HeaderTitle { get; }
@@ -775,6 +778,9 @@ namespace Multinavigator.Idiomas
         public string Notas_MsgDelete => _L.Notas_MsgDelete;
         public string Notas_MsgConfirm => _L.Notas_MsgConfirm;
         // ── THEMEEDITOR ──
+        public string Incognito_HTML_Description => _L.Incognito_HTML_Description;
+        public string Incognito_HTML_Header => _L.Incognito_HTML_Header;
+        public string Incognito_HTML_Title => _L.Incognito_HTML_Title;
         public string Theme_ColorDarkWebContent => _L.Theme_ColorDarkWebContent;
         public string Theme_WindowTitle => _L.Theme_WindowTitle;
         public string Theme_HeaderTitle => _L.Theme_HeaderTitle;

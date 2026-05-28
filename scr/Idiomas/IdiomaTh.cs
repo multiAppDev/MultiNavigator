@@ -3,6 +3,9 @@ namespace Multinavigator.Idiomas
 {
     internal class IdiomaTh : IIdiomaStrings
     {
+        public string Incognito_HTML_Description     => "พิมพ์ URL หรือค้นหาบางอย่างในแถบด้านบน<br/>กิจกรรมของคุณจะไม่ถูกบันทึกไว้ในอุปกรณ์นี้";
+        public string Incognito_HTML_Header          => "แท็บไม่ระบุตัวตนใหม่";
+        public string Incognito_HTML_Title           => "โหมดไม่ระบุตัวตน";
         public string About_Github            => "ดูโค้ดบน GitHub";
         public string About_Github_button             => "⭐ ให้ดาวบน GitHub";
         public string Theme_ColorDarkWebContent      => "เนื้อหาเว็บในโหมดมืด";

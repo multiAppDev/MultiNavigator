@@ -3,6 +3,9 @@ namespace Multinavigator.Idiomas
 {
     internal class IdiomaSw : IIdiomaStrings
     {
+        public string Incognito_HTML_Description     => "Andika URL au utafute kitu kwenye upau ulio hapo juu.<br/>Shughuli yako haitahifadhiwa kwenye kifaa hiki.";
+        public string Incognito_HTML_Header          => "Tabu mpya ya incognito";
+        public string Incognito_HTML_Title           => "Incognito";
         public string About_Github            => "Angalia nambari kwenye GitHub";
         public string About_Github_button             => "⭐ Toa nyota kwenye GitHub";
         public string Theme_ColorDarkWebContent      => "Maudhui ya wavuti katika hali ya giza";

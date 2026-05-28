@@ -3,6 +3,9 @@ namespace Multinavigator.Idiomas
 {
     internal class IdiomaZh : IIdiomaStrings
     {
+        public string Incognito_HTML_Description     => "在上方栏中输入网址或搜索内容。<br/>您的活动不会保存在此设备上。";
+        public string Incognito_HTML_Header          => "新的无痕标签页";
+        public string Incognito_HTML_Title           => "无痕模式";
         public string About_Github            => "在 GitHub 上查看代码";
         public string About_Github_button             => "⭐ 在 GitHub 上加星标";
         public string Theme_ColorDarkWebContent      => "深色模式下的网页内容";
