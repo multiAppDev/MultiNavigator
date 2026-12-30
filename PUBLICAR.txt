@@ -1,0 +1,17 @@
+MULTINAVIGATOR 7 — Web oficial (propuesta)
+
+1. Descomprime este ZIP. Sube el contenido de la carpeta a la raíz del repositorio multiAppDev/MultiNavigator, conservando el código, README y demás archivos existentes. Los nuevos archivos son index.html, en/index.html, es/index.html, mn-web/..., sitemap.xml y .nojekyll. Comprueba primero que no exista ya ninguno de esos nombres en la rama que elijas.
+2. En GitHub, Settings > Pages, elige Deploy from a branch, main y / (root); guarda.
+3. Cuando GitHub termine, comprueba https://multiappdev.github.io/MultiNavigator/ (entrada automática), https://multiappdev.github.io/MultiNavigator/en/ y https://multiappdev.github.io/MultiNavigator/es/.
+4. En Google Search Console añade una propiedad de prefijo de URL para la URL anterior (con final /). Verifica la propiedad según las instrucciones de Google (si pide un HTML de verificación, súbelo junto a index.html). Inspecciona la URL y solicita indexación; envía sitemap.xml.
+5. Actualiza el enlace de descarga y la versión en en/index.html y es/index.html cada vez que publiques una nueva versión. Si utilizas un dominio propio, sustituye la URL base en los metadatos canonical, hreflang, datos estructurados y sitemap.xml.
+
+Los PNG y logotipo SVG son copias de los originales de screenshots/ del repositorio. Los seis vídeos MP4 originales se incluyen localmente: uno procede de screenshots/videos/ y cinco de los adjuntos públicos del README. Los pósteres JPG son fotogramas de los propios vídeos. Se ha incorporado el contenido informativo de README.md y README.es.md a las secciones correspondientes. Todas las capturas pueden abrirse en un visor con zoom y desplazamiento. La página no requiere Node, compilación, servidor ni librerías de terceros, y detecta el tema del sistema por defecto (Automático), con opción manual Clara/Oscura que se recuerda localmente. La entrada raíz detecta el idioma principal del navegador: español (es, es-ES, es-CO, es-PE, es-419, etc.) muestra español; cualquier otro idioma muestra inglés. El selector EN/ES guarda la elección manual localmente. Las URLs /en/ y /es/ son páginas estáticas independientes, accesibles directamente sin redirección de idioma; la raíz es x-default. Así se conservan los enlaces rastreables y la separación de idiomas para SEO.
+
+SEO Y POSICIONAMIENTO
+- En portada se identifica MultiNavigator 7 como navegador web gratuito para Windows, multipanel, de código abierto y con sesiones aisladas para trabajar con cuatro asistentes de IA.
+- Las páginas son HTML estático indexable, con títulos y descripciones únicos, enlaces canónicos, hreflang, sitemap XML, datos estructurados SoftwareApplication, texto alternativo y metadatos de compartición.
+- No se han inventado puntuaciones ni reseñas para los datos estructurados. Google puede exigir reseñas auténticas para resultados enriquecidos de software.
+- Una vez publicada la web, enlázala desde la descripción y el README de GitHub, solicita indexación en Search Console y registra el sitemap. Comprueba cobertura, rendimiento y Core Web Vitals cuando tenga datos reales. El SEO técnico no garantiza una posición concreta, especialmente en búsquedas genéricas de navegadores.
+
+Este paquete no se ha publicado ni se ha modificado GitHub. Revisar textos, capturas y enlace de descarga antes de publicar. No se redistribuye el instalador: se enlaza al publicado por el autor.

@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MultiNavigator 7 — Choose your language</title><meta name="description" content="MultiNavigator 7 is a free, open-source multi-panel Windows web browser. Choose English or Spanish.">
+<meta name="robots" content="index, follow"><meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://multiappdev.github.io/MultiNavigator/"><link rel="alternate" hreflang="en" href="https://multiappdev.github.io/MultiNavigator/en/"><link rel="alternate" hreflang="es" href="https://multiappdev.github.io/MultiNavigator/es/"><link rel="alternate" hreflang="x-default" href="https://multiappdev.github.io/MultiNavigator/">
+<link rel="icon" type="image/png" href="mn-web/media/logo96trans.png">
+<script>(function(){
+  var preference='auto';
+  try {
+    var saved=localStorage.getItem('mn-theme-preference-v2');
+    if(saved==='light'||saved==='dark')preference=saved;
+  }catch(e){}
+  var dark=preference==='dark'||(preference==='auto'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);
+  document.documentElement.dataset.theme=dark?'dark':'light';
+})();</script><link rel="stylesheet" href="mn-web/style.css">
+<script src="mn-web/locale.js"></script><script>if(window.mnLocale)window.mnLocale.routeHome();</script>
+</head><body><main class="locale-landing"><img src="mn-web/media/logo96trans.png" alt="" width="96" height="96"><h1>MultiNavigator 7</h1><p>Choose your language · <span lang="es">Elige tu idioma</span></p><nav class="locale-links lang" aria-label="Language"><a class="btn btn-primary" lang="en" hreflang="en" href="en/">English</a><a class="btn btn-secondary" lang="es" hreflang="es" href="es/">Español</a></nav></main></body></html>
