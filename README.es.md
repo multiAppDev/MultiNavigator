@@ -5,6 +5,10 @@
   <strong>Español 🇪🇸</strong>
 </p>
 
+<h3 align="center">
+  🌐 <a href="https://multiappdev.github.io/MultiNavigator/es/">Web oficial — MultiNavigator 7</a>
+</h3>
+
 ### 🚀 Un navegador para Windows limpio, rápido y totalmente privado. Sin anuncios. Sin rastreo. Sin concesiones. Navega x4 también en 2026.
 
 
