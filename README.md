@@ -5,7 +5,9 @@
   <a href="README.es.md">Español 🇪🇸</a>
 </p>
 
-### 🌐 [Official Website — MultiNavigator 7](https://multiappdev.github.io/MultiNavigator/en/)
+<h3 align="center">
+  🌐 <a href="https://multiappdev.github.io/MultiNavigator/en/">Official Website — MultiNavigator 7</a>
+</h3>
 
 ### 🚀 A clean, fast, and fully private Windows browser. No ads. No tracking. No compromises. Surf x4 also in 2026.
 
