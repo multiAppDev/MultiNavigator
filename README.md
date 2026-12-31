@@ -52,6 +52,21 @@ Manage four independent instances in a single window, optimizing workflow and el
 
 https://github.com/user-attachments/assets/44a2c553-151a-47dd-bed8-77fb5a75eb42
 
+## 🤖 Work with Four AI Assistants Simultaneously
+
+Open ChatGPT, Gemini, Claude and Microsoft Copilot side by side in a single window, each in its own independent private session.
+
+- Compare answers from different AI assistants in real time.
+- Research multiple topics simultaneously.
+- Work with different accounts without mixing cookies or session data.
+- Use multiple accounts from the same AI service independently.
+
+<div align="center">
+  <img src="mn-web/media/multinavigator-4-ai.png" width="100%" alt="MultiNavigator 7 — Four AI assistants running simultaneously">
+  <br>
+  <sub>Illustrative mockup with sample conversations.</sub>
+</div>
+
 ### Home Pages and Search Engine
 Set a different home URL for each panel and choose your preferred global search engine for a tailored browsing experience.
 
