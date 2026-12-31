@@ -52,6 +52,8 @@ Manage four independent instances in a single window, optimizing workflow and el
 
 https://github.com/user-attachments/assets/44a2c553-151a-47dd-bed8-77fb5a75eb42
 
+<br>
+
 ## 🤖 Work with Four AI Assistants Simultaneously
 
 Open ChatGPT, Gemini, Claude and Microsoft Copilot side by side in a single window, each in its own independent private session.
@@ -66,6 +68,8 @@ Open ChatGPT, Gemini, Claude and Microsoft Copilot side by side in a single wind
   <br>
   <sub>Illustrative mockup with sample conversations.</sub>
 </div>
+
+<br>
 
 ### Home Pages and Search Engine
 Set a different home URL for each panel and choose your preferred global search engine for a tailored browsing experience.
